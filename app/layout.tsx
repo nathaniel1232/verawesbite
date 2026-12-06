@@ -4,6 +4,7 @@ import './globals.css'
 
 import { SITE_URL } from '@/lib/site'
 import { StoreLinkLocaliser } from '@/components/store-link'
+import { ORG_LD } from '@/lib/founder'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -17,6 +18,8 @@ export const metadata: Metadata = {
     default: 'Optimally · Real food. A clearer way to eat.',
     template: '%s · Optimally',
   },
+  authors: [{ name: 'Nathaniel Fiskå', url: 'https://www.optimallyapp.com/about/' }],
+  creator: 'Nathaniel Fiskå',
   description:
     'Understand your food with Optimally. Explore ingredients, whole-food meal ideas, micronutrients, and the thinking behind our approach.',
   icons: {
@@ -64,6 +67,12 @@ export default function RootLayout({
       <body>
         {children}
         <StoreLinkLocaliser />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(ORG_LD).replace(/</g, '\\u003c'),
+          }}
+        />
       </body>
     </html>
   )

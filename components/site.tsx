@@ -57,14 +57,16 @@ export function SiteFooter() {
             <a href={APP_STORE_URL}>Download</a>
             <Link href="/guides/">Guides</Link>
             <Link href="/support/">Support</Link>
+            <Link href="/about/">About</Link>
             <Link href="/contact/">Contact</Link>
             <Link href="/privacy/">Privacy</Link>
             <Link href="/terms/">Terms</Link>
           </div>
         </div>
         <div className="copyright">
-          © 2026 Optimally. Product data from Open Food Facts, used under the
-          ODbL.
+          © 2026 Optimally. Founded by{' '}
+          <Link href="/about/">Nathaniel Fiskå</Link>. Product data from Open
+          Food Facts, used under the ODbL.
         </div>
         <div className="disclaimer">
           Optimally&rsquo;s scores are an information tool, not medical advice.

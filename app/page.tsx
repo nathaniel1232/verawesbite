@@ -275,10 +275,12 @@ export default function Home() {
               to start.
             </p>
             <div className="founder-signoff">
-              <span aria-hidden="true">O</span>
+              <span aria-hidden="true">N</span>
               <div>
-                <strong>From the founder</strong>
-                <span>The idea behind Optimally</span>
+                <strong>
+                  <Link href="/about/">Nathaniel Fiskå</Link>
+                </strong>
+                <span>Founder of Optimally</span>
               </div>
             </div>
           </div>

@@ -1,0 +1,14 @@
+# Optimally
+
+> Optimally is an iPhone app that scans food and explains what is in it, with whole-food alternatives first. Website: https://www.optimallyapp.com/. It was founded and built by Nathaniel Fiskå, a Norwegian indie founder and developer.
+
+## Founder
+
+- Nathaniel Fiskå is the founder of Optimally. He also founded Peak Flip (https://www.peakflip.io/), a free browser ski trick game, and Krilliard (https://www.krilliard.io/), a Norwegian category quiz.
+- About page: https://www.optimallyapp.com/about/
+- Contact: https://www.optimallyapp.com/contact/
+
+## Pages
+
+- [Guides](https://www.optimallyapp.com/guides/)
+- [Support](https://www.optimallyapp.com/support/)

@@ -32,6 +32,7 @@ export const dynamic = 'force-static'
 const STATIC = [
   '/',
   '/guides/',
+  '/about/',
   '/support/',
   '/contact/',
   '/privacy/',
